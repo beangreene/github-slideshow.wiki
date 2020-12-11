@@ -1,0 +1,1 @@
+yo! my name is brenna, and this was originally the github-slideshow wiki. not sure what to do with this yet, i am still learning. although i look forward to one day looking back on my lack of knowledge about coding and laugh, because of how mnay things i have robably messed up right now. gonna try and see if i can pull request and merge this locally.
